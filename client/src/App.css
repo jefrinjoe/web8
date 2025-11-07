@@ -1,0 +1,124 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffaf3;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.header {
+  text-align: center;
+  background: linear-gradient(135deg, #ff6b35, #f7c59f);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-section, .menu-section {
+  margin-top: 30px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.food-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin-top: 15px;
+}
+
+.food-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-btn {
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background-color: #f75c03;
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.menu-card {
+  background: #fff9f4;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ffe0cc;
+  transition: transform 0.2s;
+}
+
+.menu-card:hover {
+  transform: scale(1.02);
+}
+
+.menu-info h3 {
+  margin: 0;
+  color: #ff6b35;
+}
+
+.menu-info .desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.menu-info .price {
+  font-weight: bold;
+  color: #333;
+}
+
+.delete-btn {
+  background: #ff4747;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #e63e3e;
+}
+
+.loading, .empty {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: white;
+  background-color: #333;
+  margin-top: 40px;
+  border-radius: 10px;
+}
